@@ -1,0 +1,27 @@
+{
+  "input_files": [
+    "C:\\Users\\HP\\Downloads\\NATIONAL UNANI MORBIDITY CODES.csv"
+  ],
+  "files_processed": 1,
+  "merged_duplicates": [],
+  "per_file": [
+    {
+      "file": "C:\\Users\\HP\\Downloads\\NATIONAL UNANI MORBIDITY CODES.csv",
+      "rows_total": 2522,
+      "rows_skipped": 2,
+      "missing_code_rows": [],
+      "missing_display_rows": [
+        {
+          "row": 2,
+          "code": "UM"
+        },
+        {
+          "row": 3,
+          "code": "UM-DIS"
+        }
+      ],
+      "missing_definition_rows": [],
+      "duplicates": []
+    }
+  ]
+}

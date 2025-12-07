@@ -1,0 +1,18 @@
+{
+  "name": "icd-test-api",
+  "version": "1.0.0",
+  "description": "Mini API for ICD-11 TM2 sample data",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

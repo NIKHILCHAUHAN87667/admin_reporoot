@@ -1,0 +1,897 @@
+[
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/968797594",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#968797594",
+    "code": "SK52",
+    "source": "http://id.who.int/icd/entity/968797594",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Tremor disorder (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Tremor disorder (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) kampaḥ (b) Pāṇikkampa vātam (c) Ra'sha"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Parkinsonism (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Aggrevation of Aẕal causing tremors disorder (TM2)"
+        },
+        "foundationReference": "http://id.who.int/icd/entity/858983158"
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/110329586",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#110329586",
+    "code": "SP51",
+    "source": "http://id.who.int/icd/entity/110329586",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Fever (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Fever (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) jvaraḥ (b) Kaiccal (c) Ḥumma"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Pyrexia (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Elevated body temperature (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Febrile illness (TM2)"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/1287951255",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#1287951255",
+    "code": "SP59",
+    "source": "http://id.who.int/icd/entity/1287951255",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Cough (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Cough (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) kāsaḥ (b) Irumal (c) Su'āl"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Dry cough (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Productive cough (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Persistent cough (TM2)"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/1507843407",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#1507843407",
+    "code": "SP61",
+    "source": "http://id.who.int/icd/entity/1507843407",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Headache (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Headache (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) śiroruja (b) Talai vali (c) Ṣudā' al-ra's"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Migraine (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Tension headache (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Cluster headache (TM2)"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/590686526",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#590686526",
+    "code": "SP63",
+    "source": "http://id.who.int/icd/entity/590686526",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Nausea and vomiting (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Nausea and vomiting (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) chardi (b) Kaya vanti (c) Ghashayan wa-qay'"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Emesis (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Motion sickness (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Morning sickness (TM2)"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/858983158",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#858983158",
+    "code": "SA01",
+    "source": "http://id.who.int/icd/entity/858983158",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Fatigue (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Fatigue (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) klamaḥ (b) Sūram illāmal (c) Ta'b"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Tiredness (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Exhaustion (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Weakness (TM2)"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/729410923",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#729410923",
+    "code": "SA05",
+    "source": "http://id.who.int/icd/entity/729410923",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Dizziness (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Dizziness (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) bhramaḥ (b) Thulivu (c) Dukhār"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Vertigo (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Lightheadedness (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Balance disorder (TM2)"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/482956174",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#482956174",
+    "code": "SA09",
+    "source": "http://id.who.int/icd/entity/482956174",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Insomnia (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Insomnia (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) anidrā (b) Thūkkam tarāmai (c) Arāq"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Sleep disorder (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Sleeplessness (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Sleep disturbance (TM2)"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/639281745",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#639281745",
+    "code": "SA13",
+    "source": "http://id.who.int/icd/entity/639281745",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Anxiety (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Anxiety (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) cintā (b) Aṉacāṉam (c) Qalaq"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Worry (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Nervousness (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Apprehension (TM2)"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/817563492",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#817563492",
+    "code": "SA17",
+    "source": "http://id.who.int/icd/entity/817563492",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Depression (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Depression (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) viṣādaḥ (b) Maṉac cūḻcci (c) Ikbitāb"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Low mood (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Melancholy (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Sadness (TM2)"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/295836471",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#295836471",
+    "code": "SD01",
+    "source": "http://id.who.int/icd/entity/295836471",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Abdominal pain (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Abdominal pain (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) udaraśūla (b) Vayiru vali (c) Alam al-baṭn"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Stomach ache (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Belly pain (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Cramps (TM2)"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/683492517",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#683492517",
+    "code": "SD05",
+    "source": "http://id.who.int/icd/entity/683492517",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Diarrhea (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Diarrhea (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) atisāraḥ (b) Vēntu veḷḷai (c) Ishal"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Loose stools (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Dysentery (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Bowel disorder (TM2)"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/927563184",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#927563184",
+    "code": "SD09",
+    "source": "http://id.who.int/icd/entity/927563184",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Constipation (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Constipation (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) vibandhaḥ (b) Malam cūḻal (c) Imsak"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Irregular bowel (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Hard stools (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Infrequent defecation (TM2)"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/471928365",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#471928365",
+    "code": "SD13",
+    "source": "http://id.who.int/icd/entity/471928365",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Heartburn (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Heartburn (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) amlapitta (b) Irattam eriyal (c) Ḥaraqa al-ma'ida"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Acid reflux (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "GERD (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Indigestion (TM2)"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/826493571",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#826493571",
+    "code": "SG01",
+    "source": "http://id.who.int/icd/entity/826493571",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Back pain (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Back pain (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) pṛṣṭhaśūla (b) Mutuku vali (c) Alam al-ẓahr"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Lower back pain (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Lumbago (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Spinal pain (TM2)"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/639182745",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#639182745",
+    "code": "SG05",
+    "source": "http://id.who.int/icd/entity/639182745",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Joint pain (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Joint pain (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) sandhiśūla (b) Kāl mūṉṟai vali (c) Alam al-mafasil"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Arthralgia (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Arthritis (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Rheumatism (TM2)"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/284917365",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#284917365",
+    "code": "SG09",
+    "source": "http://id.who.int/icd/entity/284917365",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Muscle pain (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Muscle pain (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) māṃsaśūla (b) Tacai vali (c) Alam al-'adala"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Myalgia (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Muscle spasm (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Cramp (TM2)"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/739281645",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#739281645",
+    "code": "SG13",
+    "source": "http://id.who.int/icd/entity/739281645",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Chest pain (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Chest pain (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) urasyaśūla (b) Neduṉ vali (c) Alam al-sadr"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Thoracic pain (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Angina (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Precordial pain (TM2)"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/928471635",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#928471635",
+    "code": "SJ01",
+    "source": "http://id.who.int/icd/entity/928471635",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Skin rash (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Skin rash (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) tvakpradara (b) Tōl pacalai (c) Ṭafḥ al-jild"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Dermatitis (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Eczema (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Hives (TM2)"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "http://id.who.int/icd/contexts/contextForLinearizationEntity.json",
+    "@id": "http://id.who.int/icd/release/11/2025-01/mms/365927481",
+    "parent": ["http://id.who.int/icd/release/11/2025-01/mms/627880448"],
+    "browserUrl": "https://icd.who.int/browse/2025-01/mms/en#365927481",
+    "code": "SJ05",
+    "source": "http://id.who.int/icd/entity/365927481",
+    "classKind": "category",
+    "title": {
+      "@language": "en",
+      "@value": "Itching (TM2)"
+    },
+    "indexTerm": [
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Itching (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "(a) kanduḥ (b) Cural (c) Ḥakka"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Pruritus (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Skin irritation (TM2)"
+        }
+      },
+      {
+        "label": {
+          "@language": "en",
+          "@value": "Scratching (TM2)"
+        }
+      }
+    ]
+  }
+]
